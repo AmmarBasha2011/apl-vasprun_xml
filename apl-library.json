@@ -1,0 +1,20 @@
+{
+  "name": "vasprun_xml",
+  "package": "vasprun-xml",
+  "version": "1.0.0",
+  "title": "مكتبة vasprun_xml — مكتبة vasprun للغة APL للغة APL",
+  "description": "مكتبة vasprun للغة APL. كلمات عربية للغة APL تلف حزمة vasprun.",
+  "entry": "vasprun_xml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vasprun-xml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vasprun_xml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vasprun_xml"
+}
